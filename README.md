@@ -55,7 +55,8 @@ the principles above were set on november 10, 2026. the system does not match th
 | handh.dev | `wlkractions-test` | private workhorse runner acceptance checks |
 | howeth and harp | `handh-website` | public website and hhq |
 | howeth and harp | `hh-wiki` | private standards hub: wiki deployment, starter pages and operating guidance; live pages at [wiki.howethandharp.com](https://wiki.howethandharp.com) |
-| bubbas fireworks | `bubbas-mono` | website and bulk ordering, hq, mobile app, brand studio, info links, shared ui, hours and creative tools |
+| bubbas fireworks | `bubbas-mono` | website and bulk ordering, hq, info links, shared ui, hours and creative tools |
+| bubbas fireworks | `bubbas-mobile-app` | customer iOS and Android app |
 | bubbas fireworks | `bubbas-arcade` | web arcade, including redcoat rampage and tribal |
 | fat man wholesale | `fatman-wholesale` | wholesale website, customer accounts and owner order desk |
 | warecasa | `WareCasa` | inventory and operations for a fireworks business |
