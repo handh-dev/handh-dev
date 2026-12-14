@@ -23,6 +23,8 @@ every piece of work is judged by one test: did it shorten the distance between t
 
 the shared vocabulary is in [CONTEXT.md](CONTEXT.md). use those words and avoid the ones it lists.
 
+Before building a private company review, read `~/hq/rules/REVIEWS.md`. It covers review.handh.dev, including site plans and permit checklists.
+
 ## how it runs
 
 - one aws ec2 server, created with opentofu
